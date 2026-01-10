@@ -12,4 +12,4 @@ export const BG_IMG = "https://i.pinimg.com/474x/af/f0/6f/aff06fb3660a32e8f90bde
 
 export const Languages = [{identifier:"eng",name:"English"},{identifier:"hindi",name:"Hindi"}]
 
-export const OpenAPI_Key = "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"
+// export const OpenAPI_Key = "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"
