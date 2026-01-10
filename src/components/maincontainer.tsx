@@ -9,7 +9,7 @@ const Maincontainer = () => {
   const mainMovie = movies[0] as { original_title: string; overview: string; id: string | number }
   const { original_title, overview, id } = mainMovie
   return (
-    <div className='pt-[30%] bg-black md:pt-0'>
+    <div className='pt-[20%] sm:pt-[15%] md:pt-[10%] lg:pt-0 bg-black'>
       <Videotitle title={original_title} overview={overview} />
       <VideoBackground movieId={id}/>
       

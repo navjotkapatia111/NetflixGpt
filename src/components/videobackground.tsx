@@ -24,9 +24,12 @@ const VideoBackground = ({ movieId }: VideoBackgroundProps) => {
           title="YouTube video player"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
         ></iframe>
       ) : (
-        <p>Loading Trailer...</p>
+        <div className="w-screen aspect-video bg-black flex items-center justify-center">
+          <p className="text-white text-sm sm:text-base md:text-lg">Loading Trailer...</p>
+        </div>
       )}
     </div>
   );
