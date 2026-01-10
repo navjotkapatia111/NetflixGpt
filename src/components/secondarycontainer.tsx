@@ -8,11 +8,12 @@ const Secondarycontainer = () => {
   return (
     movies&&(
     <div className="w-screen bg-black">
-      <div className="-mt-52 pl-12 relative z-50">
-      <Movielist title={"Now Playing"} movies={movies?.nowplayingmovies} />
+      <div className="-mt-30 pl-12 relative z-50">
+      <Movielist title={"Now Playing"} movies={movies?.nowplayingmovies} />   
       <Movielist title={"Popular"}movies={movies?.popular} />
       <Movielist title={"Trending"} movies={movies?.toprated} />
       <Movielist title={"Upcoming"}movies={movies?.upcoming} />
+      
       
       </div>      
     </div>
