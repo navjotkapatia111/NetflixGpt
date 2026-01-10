@@ -18,7 +18,7 @@ const Header = () => {
     signOut(auth).then(()=>{
       navigate('/')
     }).catch((error)=>{
-      navigate('/error',error)
+      console.error(error)
     }) 
   }
   useEffect(()=>{

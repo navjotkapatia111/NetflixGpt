@@ -28,10 +28,8 @@ const Login = () => {
     if(message) return 
 
     if(!isSignIn){
-
       createUserWithEmailAndPassword(auth, emailvalue, passwordvalue)
   .then((userCredential) => {
-    // Signed up 
     const user = userCredential.user;
     updateProfile(user, {
       displayName: name.current?.value, photoURL: USER_Avatar
@@ -69,6 +67,7 @@ const Login = () => {
     const errorMessage = error.message;
 
     seterrormessage(errorCode + " " + errorMessage)
+    navigate('/')
   });
     }
   }
